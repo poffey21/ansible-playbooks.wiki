@@ -5,8 +5,9 @@ production                # inventory file for production servers
 staging                   # inventory file for staging environment
 
 group_vars/
+   all                    # variables for all hosts ([can be a directory too](http://hakunin.com/six-ansible-practices#path-to-success-2))
    group1                 # here we assign variables to particular groups
-   group2                 # ""
+   group2                 # group_vars 
 host_vars/
    hostname1              # if systems need specific variables, put them here
    hostname2              # ""
